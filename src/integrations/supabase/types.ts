@@ -30,6 +30,7 @@ export type Database = {
           video_id: string | null
           video_provider: string
         }
+        ComputedFields: never
         Insert: {
           amostra_gratis?: boolean
           created_at?: string
@@ -90,6 +91,7 @@ export type Database = {
           titulo: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           banner_url?: string | null
           capa_url?: string | null
@@ -140,6 +142,7 @@ export type Database = {
           tamanho_bytes: number | null
           tipo_mime: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           demanda_id: string
@@ -180,6 +183,7 @@ export type Database = {
           valor_anterior: string | null
           valor_novo: string | null
         }
+        ComputedFields: never
         Insert: {
           autor?: string | null
           campo?: string | null
@@ -212,6 +216,7 @@ export type Database = {
           id: string
           texto: string
         }
+        ComputedFields: never
         Insert: {
           autor: string
           created_at?: string
@@ -246,6 +251,7 @@ export type Database = {
           status_anterior: string | null
           status_novo: string
         }
+        ComputedFields: never
         Insert: {
           alterado_por?: string | null
           created_at?: string
@@ -291,6 +297,7 @@ export type Database = {
           updated_at: string
           velocidade: string
         }
+        ComputedFields: never
         Insert: {
           briefing: string
           concluida_em?: string | null
@@ -356,6 +363,7 @@ export type Database = {
           titulo: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           autor_nome?: string
           categoria?: string
@@ -396,6 +404,7 @@ export type Database = {
           topico_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           autor_id: string
           autor_nome?: string
@@ -437,6 +446,7 @@ export type Database = {
           titulo: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           autor_id: string
           autor_nome?: string
@@ -482,6 +492,7 @@ export type Database = {
           updated_at: string
           whatsapp: string
         }
+        ComputedFields: never
         Insert: {
           ativo?: boolean
           cidade: string
@@ -531,6 +542,7 @@ export type Database = {
           origem: string | null
           telefone: string
         }
+        ComputedFields: never
         Insert: {
           cidade?: string | null
           created_at?: string
@@ -571,6 +583,7 @@ export type Database = {
           telefone: string
           unidades: string | null
         }
+        ComputedFields: never
         Insert: {
           cidade?: string | null
           colaboradores?: string | null
@@ -618,6 +631,7 @@ export type Database = {
           telefone: string
           total: number | null
         }
+        ComputedFields: never
         Insert: {
           acertos?: number | null
           created_at?: string
@@ -651,6 +665,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           ativa?: boolean
           created_at?: string
@@ -692,6 +707,7 @@ export type Database = {
           nome: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           bio?: string | null
@@ -724,6 +740,7 @@ export type Database = {
           titulo: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           curso_id: string
@@ -769,6 +786,7 @@ export type Database = {
           slug: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           ativo?: boolean
           categoria?: string
@@ -814,6 +832,7 @@ export type Database = {
           nome: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           aprovado?: boolean
           created_at?: string
@@ -846,6 +865,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           aula_id: string
           concluida?: boolean
@@ -881,6 +901,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -910,6 +931,7 @@ export type Database = {
           nome: string | null
           whatsapp: string | null
         }
+        ComputedFields: never
         Insert: {
           cidade?: string | null
           estado?: string | null
@@ -938,7 +960,10 @@ export type Database = {
       }
     }
     Functions: {
-      gerar_protocolo_demanda: { Args: never; Returns: string }
+      gerar_protocolo_demanda: {
+        Args: Record<PropertyKey, never>
+        Returns: string
+      }
       has_role: {
         Args: {
           _role: Database["public"]["Enums"]["app_role"]
