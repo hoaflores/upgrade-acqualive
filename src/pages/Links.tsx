@@ -17,7 +17,6 @@ type LinkItem = {
  * IMPORTANTE: toda nova rota publica do projeto deve ser adicionada aqui.
  */
 const LINKS: LinkItem[] = [
-  { path: "/guarida", title: "Acqualive e Guarida", description: "Proposta de parceria para os condomínios administrados pela Guarida.", category: "Parcerias" },
   { path: "/sao-paulo", title: "Acqualive São Paulo", description: "Purificadores, ionizadores e atendimento Acqualive em São Paulo.", category: "Institucional" },
   { path: "/", title: "Home Acqualive", description: "Pagina inicial das paginas Acqualive.", category: "Institucional" },
   { path: "/agua-limpa", title: "Agua Limpa (VSL)", description: "Pagina mobile com video e formulario de contato.", category: "Ofertas" },

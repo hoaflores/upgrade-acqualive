@@ -35,8 +35,7 @@ export const routeMeta: RouteMeta[] = [
     path: "/guarida",
     title: "Acqualive e Guarida | Proposta de parceria",
     description: "Uma proposta de parceria para levar a Acqualive aos síndicos e moradores dos condomínios administrados pela Guarida.",
-    changefreq: "monthly",
-    priority: "0.6",
+    noindex: true,
   },
   {
     path: "/sao-paulo",
