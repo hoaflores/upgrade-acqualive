@@ -1,3 +1,7 @@
+# Guarida publication
+- [x] Preserve the supplied presentation and internalize all media at /guarida.
+- [x] Verify original presentation and prepare publication request.
+
 # Black Friday product variants
 - [x] Create Terracota-first and V Self Premium-first routes with matching purchase selections and route metadata.
 - [x] Verify both variants on desktop and mobile while preserving the original campaign experience.

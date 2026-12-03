@@ -49,6 +49,7 @@ import SaoPaulo from "./pages/SaoPaulo";
 import BlackFriday from "./pages/BlackFriday";
 import BlackTerracota from "./pages/BlackTerracota";
 import BlackPremium from "./pages/BlackPremium";
+import Guarida from "./pages/Guarida";
 import RouteSeo from "./components/RouteSeo";
 
 const queryClient = new QueryClient();
@@ -114,6 +115,7 @@ const App = () => (
             <Route path="/black-friday-26" element={<BlackFriday />} />
             <Route path="/black-terracota-26" element={<BlackTerracota />} />
             <Route path="/black-premium-26" element={<BlackPremium />} />
+            <Route path="/guarida" element={<Guarida />} />
             <Route path="/black-refis-26" element={<Navigate to="/black-friday-26" replace />} />
             <Route path="/admin/franqueados" element={<AdminFranqueados />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}

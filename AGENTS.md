@@ -1,4 +1,5 @@
 # Architecture rules
+- Serve the Guarida standalone presentation in an isolated same-origin iframe with CDN asset destinations, so its original styles and interactions remain unchanged and cannot affect other pages.
 - Black Friday product-first routes reuse the shared campaign page with explicit lead props and centralized offer data, so layouts and commercial conditions stay consistent across variants.
 - Keep the São Paulo legacy page HTML and CSS inside a Shadow DOM with native React form and interaction replacements, so the migrated Elementor design remains isolated from other landing pages without depending on WordPress.
 - São Paulo contact submissions use a dedicated public write-only edge function with validated fields and a server-fixed spreadsheet destination, so no spreadsheet credentials or read access reach the browser.

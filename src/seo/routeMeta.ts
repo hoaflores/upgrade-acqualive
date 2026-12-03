@@ -32,6 +32,13 @@ const img = (file: string) => `${SITE_URL}/images/${file}`;
 
 export const routeMeta: RouteMeta[] = [
   {
+    path: "/guarida",
+    title: "Acqualive e Guarida | Proposta de parceria",
+    description: "Uma proposta de parceria para levar a Acqualive aos síndicos e moradores dos condomínios administrados pela Guarida.",
+    changefreq: "monthly",
+    priority: "0.6",
+  },
+  {
     path: "/sao-paulo",
     title: "Acqualive São Paulo | Purificadores e Filtros de Água",
     description: "Conheça purificadores, filtros para banho e refis Acqualive. Fale com a equipe de São Paulo e consulte modelos e disponibilidade.",
