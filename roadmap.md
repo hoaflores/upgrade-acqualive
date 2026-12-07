@@ -1,3 +1,7 @@
+# Generic real-estate presentation
+- [x] Duplicate /guarida at /imobiliaria with generic partner references, preserving original design, interactions and link-only visibility.
+- [x] Verify the new presentation and confirm the Guarida page remains unchanged.
+
 # Guarida publication
 - [x] Preserve the supplied presentation and internalize all media at /guarida.
 - [x] Verify original presentation and prepare publication request.

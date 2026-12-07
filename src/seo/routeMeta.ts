@@ -32,6 +32,12 @@ const img = (file: string) => `${SITE_URL}/images/${file}`;
 
 export const routeMeta: RouteMeta[] = [
   {
+    path: "/imobiliaria",
+    title: "Acqualive e Imobiliárias | Proposta de parceria",
+    description: "Uma proposta de parceria para levar a Acqualive aos síndicos e moradores dos condomínios administrados por imobiliárias.",
+    noindex: true,
+  },
+  {
     path: "/guarida",
     title: "Acqualive e Guarida | Proposta de parceria",
     description: "Uma proposta de parceria para levar a Acqualive aos síndicos e moradores dos condomínios administrados pela Guarida.",
