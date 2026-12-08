@@ -61,24 +61,21 @@ export const routeMeta: RouteMeta[] = [
     title: "Acqualive | Purificadores e Ionizadores de Água Alcalina",
     description:
       "Água alcalina, mineralizada e livre de cloro na sua casa. Conheça a linha de purificadores e ionizadores Acqualive.",
-    changefreq: "weekly",
-    priority: "1.0",
+    noindex: true,
   },
   {
     path: "/upgrade",
     title: "Upgrade Linha V | Seu filtro antigo vale desconto | Acqualive",
     description:
       "Troque seu purificador antigo pelo novo Acqualive Linha V e ganhe até R$500 de desconto. Oferta para clientes fidelidade.",
-    changefreq: "weekly",
-    priority: "0.9",
+    noindex: true,
   },
   {
     path: "/programa-de-indicacao",
     title: "Programa de Indicação Acqualive | Indique e ganhe",
     description:
       "Indique um amigo, ele compra um purificador Acqualive e você ganha um Kit Refil no valor de R$ 457.",
-    changefreq: "monthly",
-    priority: "0.8",
+    noindex: true,
   },
   {
     path: "/massaru-emoto",
@@ -109,23 +106,20 @@ export const routeMeta: RouteMeta[] = [
     title: "Acqualive Terracota | Filtro de barro com tecnologia",
     description:
       "O Acqualive Terracota une a cerâmica tradicional à filtragem moderna para uma água fresquinha e limpa.",
-    changefreq: "monthly",
-    priority: "0.7",
+    noindex: true,
   },
   {
     path: "/comunidade-acqualive",
     title: "Ecossistema VIP Acqualive | Privilégios exclusivos",
     description:
       "Ofertas antecipadas, lives com especialistas e descontos exclusivos para quem já escolheu a melhor água.",
-    changefreq: "monthly",
-    priority: "0.6",
+    noindex: true,
   },
   {
     path: "/indica-club",
     title: "Indica Club Acqualive | Indique e seja premiado",
     description: "Compartilhe água de verdade com quem você ama e ganhe recompensas a cada indicação.",
-    changefreq: "monthly",
-    priority: "0.6",
+    noindex: true,
   },
   {
     path: "/indica-acqualive-2026",
@@ -139,15 +133,13 @@ export const routeMeta: RouteMeta[] = [
     title: "Dayan Siebra e a água que cuida da sua saúde | Acqualive",
     description:
       "A recomendação de Dayan Siebra para a água que você bebe todos os dias, com condição especial Acqualive.",
-    changefreq: "monthly",
-    priority: "0.7",
+    noindex: true,
   },
   {
     path: "/fernando-beteti",
     title: "Fernando Beteti indica Acqualive",
     description: "Conheça a escolha de Fernando Beteti para a água da família e a condição exclusiva Acqualive.",
-    changefreq: "monthly",
-    priority: "0.6",
+    noindex: true,
   },
   {
     path: "/acqualive-shower",
@@ -181,23 +173,20 @@ export const routeMeta: RouteMeta[] = [
     path: "/midia-kit",
     title: "Mídia Kit Acqualive",
     description: "Materiais, imagens e informações oficiais da marca Acqualive para parceiros e imprensa.",
-    changefreq: "monthly",
-    priority: "0.5",
+    noindex: true,
   },
   {
     path: "/parcerias-cafe",
     title: "Parcerias Acqualive para cafeterias",
     description: "Água purificada com o padrão que o café especial exige. Conheça a parceria Acqualive.",
-    changefreq: "monthly",
-    priority: "0.5",
+    noindex: true,
   },
   {
     path: "/1000-dias",
     title: "Acqualive 1000 Dias | Água nos primeiros mil dias",
     description:
       "Os primeiros mil dias de vida definem muita coisa. Entenda o papel da água nessa fase e como cuidar dela.",
-    changefreq: "monthly",
-    priority: "0.6",
+    noindex: true,
   },
   {
     path: "/franquias-solo",
@@ -220,7 +209,8 @@ export const routeMeta: RouteMeta[] = [
     title: "Acqualive Empresas | A solução ideal para a sua empresa",
     description:
       "Mude a água da sua empresa e ganhe mais economia, produtividade e saúde. Compare litragem e custo dos filtros Acqualive.",
-    noindex: true,
+    changefreq: "monthly",
+    priority: "0.8",
   },
   {
     path: "/portal-cientifico",
@@ -243,21 +233,24 @@ export const routeMeta: RouteMeta[] = [
     title: "A água da sua família está realmente limpa? | Acqualive",
     description:
       "Assista ao vídeo e descubra por que a água que você bebe pode estar prejudicando sua saúde e como a Acqualive resolve isso.",
-    noindex: true,
+    changefreq: "monthly",
+    priority: "0.8",
   },
   {
     path: "/agua-limpa-falar-serio",
     title: "Vamos falar sério sobre a água que você bebe | Acqualive",
     description:
       "A verdade sobre a água alcalina e sobre o que sai da sua torneira. Assista e entenda como proteger sua família.",
-    noindex: true,
+    changefreq: "monthly",
+    priority: "0.8",
   },
   {
     path: "/agua-limpa-ph",
     title: "Água é mesmo tudo igual? O teste de pH | Acqualive",
     description:
       "Veja o teste de pH e descubra a diferença entre a água comum e a água alcalina Acqualive.",
-    noindex: true,
+    changefreq: "monthly",
+    priority: "0.8",
   },
   {
     path: "/black-friday-26",
@@ -273,8 +266,7 @@ export const routeMeta: RouteMeta[] = [
     title: "Black Friday Terracota | Acqualive com 2 kits de refil grátis",
     description: "Terracota em destaque na Black Friday Acqualive: 2 Kits Refil Fresh Nanno V grátis, em até 10x sem juros. Ofertas até 30/11/2026.",
     image: `${SITE_URL}/black-friday/og.jpg`,
-    changefreq: "daily",
-    priority: "0.9",
+    noindex: true,
   },
   {
     path: "/black-premium-26",
@@ -354,7 +346,8 @@ export const routeMeta: RouteMeta[] = [
     path: "/calculadora-acqualive-resultados",
     title: "Resultados da calculadora de hidratação | Acqualive",
     description: "Resultados personalizados do seu plano de hidratação Acqualive.",
-    noindex: true,
+    changefreq: "monthly",
+    priority: "0.8",
   },
 ];
 
