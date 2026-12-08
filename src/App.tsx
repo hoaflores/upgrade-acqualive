@@ -51,6 +51,7 @@ import BlackTerracota from "./pages/BlackTerracota";
 import BlackPremium from "./pages/BlackPremium";
 import Guarida from "./pages/Guarida";
 import Imobiliaria from "./pages/Imobiliaria";
+import Sindicos from "./pages/Sindicos";
 import RouteSeo from "./components/RouteSeo";
 
 const queryClient = new QueryClient();
@@ -118,6 +119,7 @@ const App = () => (
             <Route path="/black-premium-26" element={<BlackPremium />} />
             <Route path="/guarida" element={<Guarida />} />
             <Route path="/imobiliaria" element={<Imobiliaria />} />
+            <Route path="/sindicos" element={<Sindicos />} />
             <Route path="/black-refis-26" element={<Navigate to="/black-friday-26" replace />} />
             <Route path="/admin/franqueados" element={<AdminFranqueados />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}

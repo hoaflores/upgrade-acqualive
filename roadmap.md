@@ -1,3 +1,7 @@
+# Syndics presentation
+- [x] Duplicate /imobiliaria at /sindicos for syndics and professional syndic companies, preserving design and commercial terms.
+- [x] Verify the new presentation, link-only visibility and unchanged source pages.
+
 # Generic real-estate presentation
 - [x] Duplicate /guarida at /imobiliaria with generic partner references, preserving original design, interactions and link-only visibility.
 - [x] Verify the new presentation and confirm the Guarida page remains unchanged.
