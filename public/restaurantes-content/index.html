@@ -364,6 +364,8 @@ button:focus-visible{outline:2px solid var(--or);outline-offset:3px}
  #produtos .prod{grid-template-rows:minmax(0,1fr) 44px 16px}
  #produtos .prod b{font-size:12px}
 }
+/* Final slide on phones: keep title and partner label inside the text area. */
+@media (max-width:600px){#fim .half{grid-template-rows:auto 34vh}#fim .tx{padding:72px 24px 28px}#fim .pair{gap:12px;margin:0 0 28px;flex-wrap:wrap}#fim .pair img{height:24px}#fim .pair b{font-size:18px}#fim h2{font-size:clamp(30px,8.4vw,38px)}}
 </style>
 </head>
 <body>
