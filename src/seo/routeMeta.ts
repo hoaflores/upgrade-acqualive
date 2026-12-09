@@ -32,6 +32,12 @@ const img = (file: string) => `${SITE_URL}/images/${file}`;
 
 export const routeMeta: RouteMeta[] = [
   {
+    path: "/restaurantes",
+    title: "Acqualive e Restaurantes | Água da casa",
+    description: "Uma parceria para transformar a água da casa em parte da experiência gastronômica e criar novas oportunidades de receita.",
+    noindex: true,
+  },
+  {
     path: "/sindicos",
     title: "Acqualive e Síndicos | Proposta de parceria",
     description: "Uma proposta de parceria para síndicos e empresas de sindicância profissional levarem água purificada aos condomínios que administram.",
