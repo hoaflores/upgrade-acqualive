@@ -325,6 +325,22 @@ button:focus-visible{outline:2px solid var(--or);outline-offset:3px}
 @keyframes shine{0%,100%{background-position:100% 0}50%{background-position:0 0}}
 @media (max-width:900px){.pil{grid-template-columns:1fr;gap:22px}.cine .bg::after{background:linear-gradient(0deg,rgba(4,7,26,.95) 10%,rgba(4,7,26,.6))}}
 @media (prefers-reduced-motion:reduce){.shine{animation:none}}
+
+/* editorial rows instead of equal column cards */
+.cine .next,.cine .pil{display:block;max-width:920px;margin-top:clamp(30px,5vh,56px);border-top:1px solid rgba(255,255,255,.16)}
+.cine .next li,.cine .pil li{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:baseline;gap:clamp(16px,3vw,48px);padding:clamp(14px,2.2vh,22px) 0;border-top:0;border-bottom:1px solid rgba(255,255,255,.16)}
+.cine .next li::before,.cine .pil li::before{display:none}
+.cine .next b,.cine .pil b{font-weight:200;font-size:clamp(24px,2.3vw,36px);letter-spacing:-.02em;line-height:1.1;margin:0;color:#fff}
+.cine .next span,.cine .pil span{font-size:16px;line-height:1.5;color:#c3cde4;max-width:40ch}
+.cine .next li:last-child b,.cine .pil li:last-child b{font-family:Georgia,serif;font-style:italic;font-weight:400;color:#e9b98f}
+#experiencia .pil{display:flex;flex-wrap:wrap;gap:0 clamp(18px,2.4vw,40px);border:0;max-width:none}
+#experiencia .pil li{display:block;border:0;padding:0}
+#experiencia .pil li+li b::before{content:"·";margin-right:clamp(18px,2.4vw,40px);color:#e9b98f;font-family:Georgia,serif}
+#experiencia .pil b{display:inline;font-size:clamp(28px,3vw,48px)}
+#experiencia .pil span{display:none}
+#experiencia .pil li:last-child b{font-family:inherit;font-style:normal;font-weight:200;color:#fff}
+#experiencia .lead+.pil+.foot-note{margin-top:22px}
+@media (max-width:900px){.cine .next li,.cine .pil li{grid-template-columns:1fr;gap:6px}#experiencia .pil{flex-direction:column}#experiencia .pil li+li b::before{display:none}}
 </style>
 </head>
 <body>
@@ -356,6 +372,7 @@ button:focus-visible{outline:2px solid var(--or);outline-offset:3px}
    <li><b>Mineralização</b><span>Incorporação de minerais à água.</span></li>
    <li><b>Alcalinização</b><span>Elevação do pH por meio da tecnologia Acqualive.</span></li>
   </ol>
+  <p style="margin-top:22px;font-size:15.5px;max-width:52ch;color:#b9c4de">Tecnologia voltada à qualidade da água, com incorporação de minerais e elevação do pH por meio da tecnologia Acqualive.</p>
  </div></div>
 </section>
 
