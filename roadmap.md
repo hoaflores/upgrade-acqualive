@@ -1,3 +1,7 @@
+# Mobile product presentations
+- [x] Fit all six purifiers within the mobile slide in /restaurantes, /guarida, /imobiliaria and /sindicos, preserving image proportions.
+- [x] Verify mobile layouts and unchanged desktop collection.
+
 # Syndics presentation
 - [x] Duplicate /imobiliaria at /sindicos for syndics and professional syndic companies, preserving design and commercial terms.
 - [x] Verify the new presentation, link-only visibility and unchanged source pages.
